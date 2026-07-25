@@ -59,6 +59,11 @@ Each client will be prompted for a username, then can send/receive messages in r
 
 ---
 
+#Demo
+
+![Chat Server Demo](demo.gif)
+---
+
 ## Example Session
 
 ```
